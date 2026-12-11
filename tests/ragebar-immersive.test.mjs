@@ -387,3 +387,18 @@ test('1.4.1: a javascript: URL in a result is never a link', { skip }, async () 
   const card = d.querySelector('.ri-results .ri-card');
   assert.ok(card && card.tagName !== 'A' && !card.getAttribute('href'), 'shown, but not as a link');
 });
+
+test('1.4.2: a skin, a brand and a placeholder from the host; the default look unchanged', { skip }, async () => {
+  const { w, d } = boot({ sagi: true, pre: '<script>window.RAGEBAR={search:"/ragesearch",sealed:true,skin:"sagi",brand:"sAGI · RAGE",placeholder:"ask sAGI what it knows…"}</script>' });
+  await tick(20); w.RagebarImmersive.open(''); await tick(60);
+  assert.ok(d.querySelector('.ri').classList.contains('ri-skin-sagi'));
+  assert.equal(d.querySelector('.ri-bar b').textContent, 'sAGI · RAGE');
+  assert.equal(d.querySelector('.ri-q').placeholder, 'ask sAGI what it knows…');
+  const plain = boot();
+  await tick(20); plain.w.RagebarImmersive.open(''); await tick(60);
+  assert.ok(![...plain.d.querySelector('.ri').classList].some((c) => c.startsWith('ri-skin-')));
+  assert.equal(plain.d.querySelector('.ri-bar b').textContent, 'RAGE');
+  const bad = boot({ pre: '<script>window.RAGEBAR={skin:"x\\" onload=alert(1)"}</script>' });
+  await tick(20); bad.w.RagebarImmersive.open(''); await tick(40);
+  assert.ok(![...bad.d.querySelector('.ri').classList].some((c) => c.startsWith('ri-skin-')), 'a skin name is a-z0-9- only');
+});

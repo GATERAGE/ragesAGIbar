@@ -189,6 +189,10 @@ is embedded) says `pending` and folds in when it lands.
   Every remote import (faicey, faice, three.js, voaicey), the DeltaVerse count and checks, LUVping, the built-in
   personas fetched from GitHub, the atlas, WordPress and the browser's dictation are off, and each control says
   so when clicked. Result links are kept only when they are http(s) or on the same site.
+- **Skins** (1.4.2): `RAGEBAR.skin`, `brand` and `placeholder`. The field's colours are CSS variables
+  (`--ri-g-rgb`, `--ri-soft`, `--ri-glass-rgb` and others), so a skin is a small stylesheet loaded after the field's own
+  style. With no skin the default look is unchanged (its resolved colours were checked equal to 1.4.1's).
+  [`skins/sagi.css`](skins/sagi.css) dresses the field as sAGI's console: indigo, cyan, near-black glass.
 
 `wordpress/ragebar-atlas-widget.html` (v2.0.0, the atlas docked into the page) is a design that was never deployed.
 
