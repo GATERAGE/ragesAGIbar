@@ -185,6 +185,10 @@ is embedded) says `pending` and folds in when it lands.
   the field fetching the atlas and the DeltaVerse count, so it talks to its own service only. First host:
   [sAGI](https://github.com/AgenticPlace/sAGI-public) (`python -m rage serve`, or `/ragesearch` in sAGI's page). The
   WordPress plugin's bundled copy is still 1.3.7 until it is rebuilt with `tools/build-plugin.mjs`.
+- **Sealed** (1.4.1, `RAGEBAR.sealed=true`): the field reaches no host but its page's origin and its own service.
+  Every remote import (faicey, faice, three.js, voaicey), the DeltaVerse count and checks, LUVping, the built-in
+  personas fetched from GitHub, the atlas, WordPress and the browser's dictation are off, and each control says
+  so when clicked. Result links are kept only when they are http(s) or on the same site.
 
 `wordpress/ragebar-atlas-widget.html` (v2.0.0, the atlas docked into the page) is a design that was never deployed.
 

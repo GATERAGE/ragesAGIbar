@@ -358,3 +358,32 @@ test('1.4.0: atlas:false and deltaverse:false make the field fetch nothing but i
   assert.deepEqual(other, [], 'nothing fetched elsewhere');
   assert.ok(d.querySelector('.ri-results .ri-card'), 'and it still answers');
 });
+
+test('1.4.1: sealed reaches no other host, whatever is clicked; links are http(s) or this site only', { skip }, async () => {
+  const { w, d, calls } = boot({ sagi: true, pre: '<script>window.RAGEBAR={search:"/ragesearch",sealed:true}</script>' });
+  const imports = [];
+  w.eval('window.__imp=[]');
+  await tick(20); w.RagebarImmersive.open(''); await tick(80);
+  await ask(w, d, 'burned hand'); await tick(80);
+  for (const b of d.querySelectorAll('.ri-btn, .ri-chip')) { try { b.click(); } catch (e) { /* a device this test page lacks */ } }
+  for (const c of [':speak', ':face', ':net', ':persona mindx', ':dictate']) { await ask(w, d, c); d.querySelector('.ri-q').dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Enter' })); await tick(40); }
+  await tick(200);
+  const off = calls.filter((c) => { const u = new URL(c, 'https://rage.pythai.net/'); return u.origin !== 'https://rage.pythai.net' || !u.pathname.startsWith('/ragesearch/'); });
+  assert.deepEqual(off, [], 'only the service was asked: ' + off.join(' '));
+  const names = [...d.querySelectorAll('.ri-roll *')].map((x) => x.textContent).join(' ');
+  assert.ok(!/mindX|bankML|Savante/.test(names), 'no built-in persona fetched from GitHub');
+  assert.ok(d.querySelector('.ri-dv').hidden, 'no DeltaVerse link');
+});
+
+test('1.4.1: a javascript: URL in a result is never a link', { skip }, async () => {
+  const { w, d } = boot({ sagi: true, pre: '<script>window.RAGEBAR={search:"/ragesearch",sealed:true}</script>' });
+  await tick(20);
+  const real = w.fetch;
+  w.fetch = (url, o) => /\/ragesearch\/search/.test(String(url))
+    ? Promise.resolve({ ok: true, status: 200, headers: { get: () => null }, json: () => Promise.resolve({ standard: 'ragesearch/1', legs: { bm25: { ok: true, ms: 1, n: 1 } },
+        results: [{ id: 'x', title: 'Bad', url: 'javascript:alert(1)', ranks: { bm25: 1 } }] }) }) : real(url, o);
+  w.RagebarImmersive.open(''); await tick(80);
+  await ask(w, d, 'bad link'); await tick(80);
+  const card = d.querySelector('.ri-results .ri-card');
+  assert.ok(card && card.tagName !== 'A' && !card.getAttribute('href'), 'shown, but not as a link');
+});
