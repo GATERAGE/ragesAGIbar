@@ -1,13 +1,13 @@
 {
   "schema": "ragebar.benchwatch/1",
-  "checkedAt": "2026-10-23T04:51:35.909Z",
+  "checkedAt": "2026-12-12T09:38:37.307Z",
   "source": {
     "url": "https://benchlm.ai/data/models.json",
-    "etag": "W/\"ab7705914d71301ecbe033e656b280f7\"",
-    "generatedAt": "2026-10-21T20:47:11.739Z",
-    "sourceLastUpdated": "October 20, 2026",
-    "totalModels": 972,
-    "rankedModels": 223,
+    "etag": "W/\"95990f5118b88fb418e7f2eab9984889\"",
+    "generatedAt": "2026-12-12T08:04:33.569Z",
+    "sourceLastUpdated": "December 12, 2026",
+    "totalModels": 1195,
+    "rankedModels": 220,
     "attribution": "Data from BenchLM.ai",
     "license": "CC BY-NC 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
@@ -20,26 +20,29 @@
       "url": "https://benchlm.ai/models/mimo-v2-6-pro",
       "releaseDate": "2026-09-22",
       "sourceType": "Open Weight",
-      "evidenceStatus": "estimated",
-      "displayScore": 73.66,
+      "evidenceStatus": "supported",
+      "displayScore": 62.9,
       "interval90": [
-        63.94,
-        83.38
+        55.25,
+        70.51
       ],
-      "overallRank": 12,
-      "openRank": 1,
+      "overallRank": 48,
+      "openRank": 11,
       "categoryScores": {
-        "agentic": 77.8,
-        "coding": 63.3,
-        "reasoning": 82.5,
-        "knowledge": 58.4
+        "agentic": 78.7,
+        "coding": 65.2,
+        "reasoning": 81.6,
+        "knowledge": 53.6
       },
       "categoryRanks": {
-        "agentic": 13,
-        "coding": 13,
-        "knowledge": 19
+        "agentic": 30,
+        "coding": 34,
+        "reasoning": 66,
+        "multimodalGrounded": 42
       },
       "benchmarks": {
+        "agentic.gertLabs": 57.89,
+        "agentic.terminalBench41": 27,
         "agentic.gdpvalAa": 1673,
         "agentic.toolathlonVerified": 76.9,
         "agentic.automationBench": 53.1,
@@ -51,11 +54,13 @@
         "agentic.cyberGym": 94,
         "agentic.exploitGym": 17.8,
         "agentic.gdpvalAaNormalized": 59.2,
-        "agentic.aaBriefcaseElo": 1515,
-        "agentic.aaAutomationBench": 58.6,
-        "agentic.aaGdpPdf": 19.2,
-        "agentic.aaTerminalBench4": 34.8,
-        "agentic.aaAnalystAgent": 37.5,
+        "agentic.aaCyberIndex": 56.1,
+        "agentic.aaCweBench": 63.3,
+        "agentic.aaDeepsecBench": 26.2,
+        "agentic.aaCyberGymE2e": 78.6,
+        "agentic.mka": 37.3,
+        "agentic.valsTerminalBench21": 67.8,
+        "agentic.aaCalendarBench": 7.7,
         "coding.deepSwe": 71.9,
         "coding.programBench": 26.5,
         "coding.terminalBench21": 89.9,
@@ -64,13 +69,15 @@
         "reasoning.stemBench120": 2.172,
         "reasoning.lcr": 86.3,
         "reasoning.critpt": 26.6,
-        "reasoning.aaMlcr": 18.3,
-        "multimodalGrounded.designArenaWebsite": 1308,
+        "multimodalGrounded.designArenaWebsite": 1363,
         "knowledge.artificialAnalysis": 46.32,
         "knowledge.aaHle": 49.4,
-        "knowledge.aaOmniscienceIndex": 8.4,
+        "knowledge.aaOmniscienceIndex": -4.5,
         "knowledge.omniscienceAccuracy": 34.8,
-        "knowledge.omniscienceHallucinationRate": 40.6,
+        "knowledge.omniscienceHallucinationRate": 60.2,
+        "external.coworkerBench": 13.7,
+        "external.frontierPhysics": 1.2,
+        "external.stealthMark": 45.8,
         "external.exploitBench": 47.9,
         "external.secBenchPro": 66.3
       },
@@ -79,10 +86,10 @@
         {
           "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
           "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
-          "sha": "b61f21852680ee02a29e946e18cf8697f4844061",
-          "lastModified": "2026-10-09T06:30:24.000Z",
-          "downloads": 101680,
-          "likes": 766
+          "sha": "c8cea722e6b03e0358b9e0ae3684b6d9c6fa01e8",
+          "lastModified": "2026-11-27T12:01:42.000Z",
+          "downloads": 35784,
+          "likes": 826
         },
         {
           "id": "Gregory-L/MiMo-V2.6-Pro-RL",
@@ -93,14 +100,259 @@
       ],
       "changes": [
         {
-          "ts": "2026-10-23T04:51:35.909Z",
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "displayScore",
+          "from": 73.66,
+          "to": 62.9
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "overallRank",
+          "from": 12,
+          "to": 48
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "openRank",
+          "from": 1,
+          "to": 11
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "evidenceStatus",
+          "from": "estimated",
+          "to": "supported"
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryScores.agentic",
+          "from": 77.8,
+          "to": 78.7
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryScores.coding",
+          "from": 63.3,
+          "to": 65.2
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryScores.reasoning",
+          "from": 82.5,
+          "to": 81.6
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryScores.knowledge",
+          "from": 58.4,
+          "to": 53.6
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryRanks.agentic",
+          "from": 13,
+          "to": 30
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryRanks.coding",
+          "from": 13,
+          "to": 34
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryRanks.knowledge",
+          "from": 19,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryRanks.reasoning",
+          "from": null,
+          "to": 66
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "categoryRanks.multimodalGrounded",
+          "from": null,
+          "to": 42
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaBriefcaseElo",
+          "from": 1515,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaAutomationBench",
+          "from": 58.6,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaGdpPdf",
+          "from": 19.2,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaTerminalBench4",
+          "from": 34.8,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaAnalystAgent",
+          "from": 37.5,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.reasoning.aaMlcr",
+          "from": 18.3,
+          "to": null
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.multimodalGrounded.designArenaWebsite",
+          "from": 1308,
+          "to": 1363
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.knowledge.aaOmniscienceIndex",
+          "from": 8.4,
+          "to": -4.5
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.knowledge.omniscienceHallucinationRate",
+          "from": 40.6,
+          "to": 60.2
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.gertLabs",
+          "from": null,
+          "to": 57.89
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.terminalBench41",
+          "from": null,
+          "to": 27
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaCyberIndex",
+          "from": null,
+          "to": 56.1
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaCweBench",
+          "from": null,
+          "to": 63.3
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaDeepsecBench",
+          "from": null,
+          "to": 26.2
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaCyberGymE2e",
+          "from": null,
+          "to": 78.6
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.mka",
+          "from": null,
+          "to": 37.3
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.valsTerminalBench21",
+          "from": null,
+          "to": 67.8
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.agentic.aaCalendarBench",
+          "from": null,
+          "to": 7.7
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.external.coworkerBench",
+          "from": null,
+          "to": 13.7
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.external.frontierPhysics",
+          "from": null,
+          "to": 1.2
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "benchmarks.external.stealthMark",
+          "from": null,
+          "to": 45.8
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
+          "slug": "mimo-v2-6-pro",
+          "field": "hf.XiaomiMiMo/MiMo-V2.6-Pro-RL.sha",
+          "from": "b61f21852680ee02a29e946e18cf8697f4844061",
+          "to": "c8cea722e6b03e0358b9e0ae3684b6d9c6fa01e8"
+        },
+        {
+          "ts": "2026-12-12T09:38:37.307Z",
           "slug": "mimo-v2-6-pro",
           "field": "hf.XiaomiMiMo/MiMo-V2.6-Pro-RL.likes",
-          "from": 765,
-          "to": 766
+          "from": 766,
+          "to": 826
         }
       ],
-      "changedAt": "2026-10-23T04:51:35.909Z"
+      "changedAt": "2026-12-12T09:38:37.307Z"
     }
   ]
 }
